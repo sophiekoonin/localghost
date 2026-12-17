@@ -3,6 +3,7 @@ const collectionId = process.env.RAINDROP_BLOGROLL_COLLECTION_ID;
 const token = process.env.RAINDROP_TOKEN;
 
 async function fetchLinks() {
+  if (!token || !collectionId) return [];
   let fetchedAll = false;
   let raindrops = [];
   let page = 0;
