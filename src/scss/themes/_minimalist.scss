@@ -12,67 +12,13 @@
   --accent-color: light-dark(oklch(0.61 0.17 299.8 / 1), oklch(92.68% 0.05627 216.115));
   --bullet: disc;
   --code-bg: light-dark(hsl(0, 0%, 92%), hsl(0, 0%, 20%));
-
-  .skyscraper {
-    display: none;
-  }
-  a,
-  button.nav-link {
-    font-size: inherit;
-    &,
-    &:visited {
-      color: var(--body-color);
-    }
-    &:hover {
-      text-decoration-style: dotted;
-      color: var(--accent-color);
-    }
-  }
-
-  header {
-    justify-content: flex-start;
-    .header {
-      font-size: var(--step-5);
-    }
-    @container (width < 600px) {
-      padding: 0;
-      justify-content: center;
-      padding-top: var(--space-l);
-    }
-  }
-
-  [data-page="index"] {
-    header h1 {
-      font-size: var(--step-8);
-    }
-  }
-
-  main {
-    @container (width > 600px) {
-      margin-block-start: var(--space-s);
-    }
-    padding: 0;
-  }
-
-  .sidebar {
-    a {
-      font-family: var(--heading-font-family);
-      text-decoration-thickness: from-font;
-      span {
-        margin-right: auto;
-      }
-      &[data-state="active"] {
-        color: light-dark(oklch(67.392% 0.19499 303.833), oklch(76.189% 0.11596 317.459));
-      }
-    }
-    .submenu-list {
-      border: 1px solid var(--body-color);
-      background: var(--background);
-      text-align: left;
-    }
-  }
-
-  footer .footer-content {
-    @extend .flow;
-  }
+  --inline-code-color:
+    light-dark(hsl(0, 0%, 20%), hsl(0, 0%, 92%)) .skyscraper {display: none;} a, button.nav-link {font-size: inherit; &,
+    &: visited {color: var(--body-color) ;} &: hover {text-decoration-style: dotted; color: var(--accent-color) ;}} header
+      {justify-content: flex-start; .header {font-size: var(--step-5) ;} @container (width < 600px) {padding: 0; justify-content: center;
+      padding-top: var(--space-l) ;}} [data-page= "index"] {header h1 {font-size: var(--step-8) ;}} main {@container (width > 600px)
+      {margin-block-start: var(--space-s) ;} padding: 0;} .sidebar {a {font-family: var(--heading-font-family) ;
+      text-decoration-thickness: from-font; span {margin-right: auto;} &[data-state= "active"]
+      {color: light-dark(oklch(67.392% 0.19499 303.833), oklch(76.189% 0.11596 317.459)) ;}} .submenu-list {border: 1px solid
+      var(--body-color) ; background: var(--background) ; text-align: left;}} footer .footer-content {@extend .flow;};
 }
