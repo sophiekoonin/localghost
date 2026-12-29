@@ -10,7 +10,7 @@ I started building websites on Geocities at the age of 10, graduating over the y
   
 By day I do computer things for profit, but by night I make music with [Mixtape](https://www.mixtapechoir.co.uk). I also enjoy gardening, baking, dogs, crafting, [mechanical keyboards](/keyboards) and [video games](/games). 
 
-I don't check social media much, so if you want to get in touch send me an email: [sophie@localghost.dev](mailto:sophie@localghost.dev).
+I don't check social media much, so if you want to get in touch send me an email: [sophie@localghost.dev](mailto:sophie@localghost.dev). (NB. Do *not* send me thinly-disguised adverts for your product or website. *Especially* not AI-generated ones. I'll mark them as spam without reading them.)
 
 ## About this site
 
