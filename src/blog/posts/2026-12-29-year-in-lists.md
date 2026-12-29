@@ -1,7 +1,6 @@
 ---
 title: "2026: the year in lists"
 date: 2026-12-29
-draft: true
 excerptText: "Some things I enjoyed this year."
 tags: ["personal", "roundup"]
 ---
