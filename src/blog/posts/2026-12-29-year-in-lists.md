@@ -24,7 +24,7 @@ Skip to bits you care about:
 
 It has been A Year.
 
-The depression cannon hit me pretty hard this year and I got quite burned out as a result. I also kept getting ill, and took a good few sick days (thank goodness for video games). It’s been hard work this week to even get myself to write this post - I really had to motivate myself to finish it off. My remaining shred of sanity I owe to my husband, my very sympathetic manager, Lucia Caminos and Jason Duval, and my dog's eternal love of cuddles. 
+The depression cannon hit me pretty hard this year and I got quite burned out as a result. I also kept getting ill, and took a good few sick days (thank goodness for video games). It’s been hard work this week to even get myself to write this post - I really had to motivate myself to finish it off. My remaining crumb of sanity I owe to my patient husband; my very sympathetic manager; Lucia Caminos and Jason Duval; and my dog's eternal love of cuddles. 
 
 ## ...blog posts
 This year I wrote about:
